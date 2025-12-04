@@ -1,0 +1,954 @@
+type: logcat
+osVersion: google/frankel/frankel:16/BD3A.251105.010.E1/2025113001:user/release-keys
+package: com.shuyu.gsygithub.gsygithubappflutter:65, targetSdk 33
+buffers: main,system,crash,events,kernel
+level: verbose
+
+--------- beginning of main
+12-04 12:17:46.547  6324  6324 I libc    : SetHeapTaggingLevel: tag level set to 0
+12-04 12:17:46.550  6324  6324 I Zygote  : Process 6324 crated for com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.551  6324  6324 I ithubappflutter: Using CollectorTypeCMC GC.
+--------- beginning of events
+12-04 12:17:46.572  6324  6324 I auditd  : avc=type=1400 audit(0.0:1389): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.572  6324  6324 W app_process64: type=1400 audit(0.0:1389): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.572  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:46.619  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:46.616  6324  6324 I auditd  : avc=type=1400 audit(0.0:1390): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.616  6324  6324 W app_process64: type=1400 audit(0.0:1390): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.627  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:46.627  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:46.627  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:46.624  6324  6324 I auditd  : avc=type=1400 audit(0.0:1391): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.624  6324  6324 W app_process64: type=1400 audit(0.0:1391): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.624  6324  6324 I auditd  : avc=type=1400 audit(0.0:1392): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.624  6324  6324 W app_process64: type=1400 audit(0.0:1392): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.624  6324  6324 I auditd  : avc=type=1400 audit(0.0:1393): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.624  6324  6324 W app_process64: type=1400 audit(0.0:1393): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.627  6324  6324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 10196 <<<<<<
+--------- switch to events
+12-04 12:17:46.628  6324  6324 I auditd  : avc=type=1400 audit(0.0:1394): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.628  6324  6324 W ithubappflutter: type=1400 audit(0.0:1394): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.628  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:46.631  6324  6324 I AndroidRuntime: Using default boot image
+12-04 12:17:46.631  6324  6324 I AndroidRuntime: Leaving lock profiling enabled
+12-04 12:17:46.631  6324  6324 W libc    : Access denied finding property "odsign.verification.success"
+--------- switch to events
+12-04 12:17:46.628  6324  6324 I auditd  : avc=type=1400 audit(0.0:1395): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=726 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.628  6324  6324 W ithubappflutter: type=1400 audit(0.0:1395): avc:  denied  { read } for  name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=726 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.631  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:46.628  6324  6324 I auditd  : avc=type=1400 audit(0.0:1396): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.628  6324  6324 W ithubappflutter: type=1400 audit(0.0:1396): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.633  6324  6324 W com.shuyu.gsygithub.gsygithubappflutter: ART APEX data files are untrusted.
+12-04 12:17:46.633  6324  6324 I com.shuyu.gsygithub.gsygithubappflutter: Using CollectorTypeCMC GC.
+--------- switch to events
+12-04 12:17:46.632  6324  6324 I auditd  : avc=type=1400 audit(0.0:1397): avc:  denied  { getattr } for  comm="ithubappflutter" path="/apex/apex-info-list.xml" dev="tmpfs" ino=88 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.632  6324  6324 W ithubappflutter: type=1400 audit(0.0:1397): avc:  denied  { getattr } for  path="/apex/apex-info-list.xml" dev="tmpfs" ino=88 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.683  6324  6324 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-04 12:17:46.690  6324  6324 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:46.690  6324  6324 D com.shuyu.gsygithub.gsygithubappflutter: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-04 12:17:46.691  6324  6324 D com.shuyu.gsygithub.gsygithubappflutter: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-04 12:17:46.691  6324  6324 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:46.692  6324  6324 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:46.693  6324  6324 I com.shuyu.gsygithub.gsygithubappflutter: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.product.device_for_attestation"
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.product.manufacturer_for_attestation"
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.product.model_for_attestation"
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1398): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1398): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1399): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1399): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1400): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1400): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1401): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1401): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1402): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1402): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.700  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:46.700  6324  6324 I auditd  : avc=type=1400 audit(0.0:1403): avc:  denied  { read } for  comm="main" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.700  6324  6324 W main    : type=1400 audit(0.0:1403): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.706  6324  6324 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-04 12:17:46.707  6324  6324 D AndroidRuntime: Calling main entry com.android.internal.os.ExecInit
+12-04 12:17:46.707  6324  6324 D Zygote  : begin preload
+12-04 12:17:46.707  6324  6324 I Zygote  : Calling ZygoteHooks.beginPreload()
+12-04 12:17:46.726  6324  6324 I Zygote  : Preloading shared libraries...
+12-04 12:17:46.726  6324  6324 D nativeloader: Load libandroid.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:46.727  6324  6324 D nativeloader: Load libjnigraphics.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:46.727  6324  6324 D nativeloader: Load libcompiler_rt.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:46.727  6324  6324 E com.shuyu.gsygithub.gsygithubappflutter: Unable to find pattern file or unable to map it for am
+12-04 12:17:46.735  6324  6324 I Zygote  : Called ZygoteHooks.endPreload()
+12-04 12:17:46.736  6324  6324 D nativeloader: Load libjavacrypto.so using APEX ns com_android_conscrypt for caller /apex/com.android.conscrypt/javalib/conscrypt.jar: ok
+12-04 12:17:46.739  6324  6324 I Zygote  : Installed AndroidKeyStoreProvider in 4ms.
+12-04 12:17:46.739  6324  6324 D Zygote  : end preload
+12-04 12:17:46.740  6324  6324 I libc    : SetHeapTaggingLevel: tag level set to 0
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.admin.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.graphicsenv.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.database.sqlite is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settingslib.widget.theme.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.companion is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.controls.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.text.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.intentresolver is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.hardware.input is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.sdk is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.input.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.tracing is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.job is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.content.res is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.net.platform.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.server.app is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.speech.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.stats is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.car.feature is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.adpf is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.location.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.assist.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.net is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.jank is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.providers.settings is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.multiuser is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.mediasession.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.shell.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.hardware.radio is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: suspend_service.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.midi is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.notification is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.jank is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.wearable is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.audio is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.chooser is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.compat is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.alarm is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.apex.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.usage is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.utils is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.chre.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.content.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.codec is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.os is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.app is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.security.keystore2 is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.hardware.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.policy is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.egg.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.security is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.autofill is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.clipboard is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.view.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.systemui is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.widget.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.nfc is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.permission.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.voice.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.content.pm is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.os is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.service.dreams is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.provider is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.job is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.webkit is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.credentials.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.documentsui.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.notification is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.appwidget.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.window.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.tv.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.os.vibrator is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.vold.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.usage is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.server is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.wm.shell is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.view.inputmethod is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.backup is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.view.accessibility is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.audio is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.am is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.print is mapped to system
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.google.android.iwlan.flags is mapped to system_ext
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.healthfitness.beta.test is mapped to com.android.healthfitness
+12-04 12:17:46.743  6324  6324 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.rkpd.flags is mapped to com.android.rkpd
+12-04 12:17:46.743  6324  6324 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.art.native.flags is mapped to com.android.art
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.org.conscrypt.net.flags is mapped to com.android.conscrypt
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.crashrecovery.flags is mapped to com.android.crashrecovery
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-04 12:17:46.744  6324  6324 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-04 12:17:46.744  6324  6324 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-04 12:17:46.744  6324  6324 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-04 12:17:46.747  6324  6342 W libc    : Access denied finding property "qemu.sf.lcd_density"
+12-04 12:17:46.747  6324  6342 W libc    : Access denied finding property "qemu.sf.lcd_density"
+--------- switch to events
+12-04 12:17:46.744  6324  6324 I auditd  : avc=type=1400 audit(0.0:1404): avc:  denied  { read } for  comm="binder:6324_1" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.744  6324  6324 W binder:6324_1: type=1400 audit(0.0:1404): avc:  denied  { read } for  name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.744  6324  6324 I auditd  : avc=type=1400 audit(0.0:1405): avc:  denied  { read } for  comm="binder:6324_1" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.744  6324  6324 W binder:6324_1: type=1400 audit(0.0:1405): avc:  denied  { read } for  name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.749  6324  6324 I Typeface: Preloading /system/fonts/Roboto-Regular.ttf
+12-04 12:17:46.749  6324  6324 I Typeface: Preloading /system/fonts/RobotoStatic-Regular.ttf
+12-04 12:17:46.751  6324  6324 I SystemFonts: Loading font config from /system/etc/fonts.xml
+--------- beginning of system
+12-04 12:17:46.765  6324  6324 V Configuration: Updating configuration, locales updated from [] to [en_AU]
+--------- switch to main
+12-04 12:17:46.769  6324  6324 D nativeloader: InitApexLibraries:
+12-04 12:17:46.769  6324  6324 D nativeloader:   com_android_art: libnativehelper.so
+12-04 12:17:46.769  6324  6324 D nativeloader:   com_android_i18n: libicui18n.so:libicuuc.so:libicu.so
+12-04 12:17:46.769  6324  6324 D nativeloader:   com_android_neuralnetworks: libneuralnetworks.so
+12-04 12:17:46.769  6324  6324 D nativeloader: InitDefaultPublicLibraries for_preload=0: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libclang_rt.hwasan-aarch64-android.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-04 12:17:46.769  6324  6324 D nativeloader: Configuring clns-1 for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.769  6324  6324 D nativeloader: InitExtendedPublicLibraries: 
+12-04 12:17:46.769  6324  6324 D nativeloader: InitVendorPublicLibraries: libOpenCL.so:libOpenCL-pixel.so:libedgetpu_client.google.so:libedgetpu_util.so:lib_aion_buffer.so:libgxp.so:libedgetpu_tachyon.google.so:libedgetpu_litert.so
+12-04 12:17:46.770  6324  6324 D nativeloader: InitProductPublicLibraries: 
+12-04 12:17:46.770  6324  6324 D nativeloader: Configuring clns-2 for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.771  6324  6324 D nativeloader: Configuring clns-3 for other apk /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.774  6324  6324 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment: Currently set values for:
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.google.android.apps.tachyon]
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native]
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment: com.shuyu.gsygithub.gsygithubappflutter is not listed in per-application setting
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast com.yottagames.gameofmafia com.Sunborn.SnqxExilium.Glo com.haoplay.game.and.exilium com.rockstargames.gtasa com.h73.jhqyna com.sega.CrazyTaxiplayhaven en.haoplay.and.rm
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment: com.shuyu.gsygithub.gsygithubappflutter is not listed in ANGLE allowlist or settings, returning default
+12-04 12:17:46.774  6324  6324 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+--------- switch to system
+12-04 12:17:46.781  6324  6345 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+--------- switch to main
+12-04 12:17:46.785  6324  6324 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-04 12:17:46.793  6324  6348 D nativeloader: Load /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so using class loader ns clns-3 (caller=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk): ok
+--------- switch to events
+12-04 12:17:46.796  6324  6324 I auditd  : avc=type=1400 audit(0.0:1406): avc:  denied  { read } for  comm="ithubappflutter" name="max_map_count" dev="proc" ino=50331 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.796  6324  6324 W ithubappflutter: type=1400 audit(0.0:1406): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=50331 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:46.830  6324  6324 D DesktopExperienceFlags: Toggle override initialized to: false
+12-04 12:17:46.830  6324  6324 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+--------- switch to events
+12-04 12:17:46.846  6324  6324 I wm_on_create_called: [Token=137352036,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=performCreate,time=60ms]
+12-04 12:17:46.846  6324  6324 I wm_on_start_called: [Token=137352036,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=handleStartActivity,time=0ms]
+12-04 12:17:46.847  6324  6324 I wm_on_resume_called: [Token=137352036,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=RESUME_ACTIVITY,time=0ms]
+--------- switch to main
+12-04 12:17:46.849  6324  6324 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:46.848  6324  6324 I auditd  : avc=type=1400 audit(0.0:1407): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:46.848  6324  6324 W ithubappflutter: type=1400 audit(0.0:1407): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:46.853  6324  6324 I wm_on_top_resumed_gained_called: [Token=137352036,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=topStateChangedWhenResumed]
+--------- switch to main
+12-04 12:17:46.854  6324  6324 I WindowExtensionsImpl: Initializing Window Extensions, vendor API level=9, activity embedding enabled=false
+12-04 12:17:46.855  6324  6354 E Dart    : ../../../flutter/third_party/dart/runtime/vm/virtual_memory_posix.cc: 569: error: mprotect failed: 13 (Permission denied)
+--------- beginning of crash
+12-04 12:17:46.855  6324  6354 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6354 (1.ui), pid 6324 (ithubappflutter)
+--------- switch to main
+12-04 12:17:46.871  6324  6324 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@fa6ef86
+12-04 12:17:46.877  6324  6324 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+--------- switch to events
+12-04 12:17:46.877  6324  6324 I surfaceview_layout: [window=SV[50997345 MainActivity],format=4,width=1080,height=2361,z=-2,sizeFrom=layout,attached=1,lifecycleStrategy=0,viewVisible=1]
+12-04 12:17:46.878  6324  6324 I surfaceview_callback: [window=SV[50997345 MainActivity],callback=surfaceCreated]
+--------- switch to main
+12-04 12:17:46.880  6324  6355 W libc    : Access denied finding property "vendor.product.pvr.debug_level"
+--------- switch to events
+12-04 12:17:46.882  6324  6324 I surfaceview_callback: [window=SV[50997345 MainActivity],callback=surfaceChanged -- format=4 w=1080 h=2361]
+12-04 12:17:46.883  6324  6324 I surfaceview_callback: [window=SV[50997345 MainActivity],callback=surfaceRedrawNeeded]
+12-04 12:17:46.883  6324  6324 I viewroot_draw_event: [window=VRI[MainActivity],event=Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+--------- switch to main
+12-04 12:17:46.884  6324  6324 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.shuyu.gsygithub.gsygithubappflutter.MainActivity@eb30047, of which baseContext=android.app.ContextImpl@2727e12
+12-04 12:17:46.929  6369  6369 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+12-04 12:17:46.930  6369  6369 I crash_dump64: performing dump of process 6324 (target tid = 6354)
+--------- switch to crash
+12-04 12:17:47.124  6369  6369 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-04 12:17:47.124  6369  6369 F DEBUG   : Build fingerprint: 'google/frankel/frankel:16/BD3A.251105.010.E1/2025113001:user/release-keys'
+12-04 12:17:47.124  6369  6369 F DEBUG   : Kernel Release: '6.6.116-android15-8-ga0feb478fc8b-4k'
+12-04 12:17:47.124  6369  6369 F DEBUG   : Revision: 'MP1.0'
+12-04 12:17:47.124  6369  6369 F DEBUG   : ABI: 'arm64'
+12-04 12:17:47.124  6369  6369 F DEBUG   : Timestamp: 2025-12-04 23:17:46.941351687+1100
+12-04 12:17:47.124  6369  6369 F DEBUG   : Process uptime: 1s
+12-04 12:17:47.124  6369  6369 F DEBUG   : Executable: /system/bin/app_process64
+12-04 12:17:47.124  6369  6369 F DEBUG   : Cmdline: com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:47.124  6369  6369 F DEBUG   : pid: 6324, tid: 6354, name: 1.ui  >>> com.shuyu.gsygithub.gsygithubappflutter <<<
+12-04 12:17:47.124  6369  6369 F DEBUG   : uid: 10196
+12-04 12:17:47.124  6369  6369 F DEBUG   : tagged_addr_ctrl: 000000000007fff1 (PR_TAGGED_ADDR_ENABLE, mask 0xfffe)
+12-04 12:17:47.124  6369  6369 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+12-04 12:17:47.124  6369  6369 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+12-04 12:17:47.124  6369  6369 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-04 12:17:47.124  6369  6369 F DEBUG   : Abort message: '../../../flutter/third_party/dart/runtime/vm/virtual_memory_posix.cc: 569: error: mprotect failed: 13 (Permission denied)'
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x0  0000000000000000  x1  00000000000018d2  x2  0000000000000006  x3  0000d9dcc033f950
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x4  000000000000000a  x5  000000000000000a  x6  000000000000000a  x7  000000000000002e
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x8  00000000000000f0  x9  875cec08e9030700  x10 0000000000000001  x11 0000dd0bd3aa2d50
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x12 0000000069317bea  x13 000000007fffffff  x14 00000000000306c8  x15 00000004296e5758
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x16 0000dd0bd3b0e330  x17 0000dd0bd3af55c0  x18 0000d9dc3936c000  x19 00000000000018b4
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x20 00000000000018d2  x21 00000000ffffffff  x22 0000d9dcc034b040  x23 0000da6480b29560
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x24 fffffffffffff000  x25 0000000000011000  x26 0000d9dcc2355000  x27 0000db91b8d2b000
+12-04 12:17:47.124  6369  6369 F DEBUG   :     x28 0000db515b65ed28  x29 0000d9dcc033f9d0
+12-04 12:17:47.124  6369  6369 F DEBUG   :     lr  0000dd0bd3a8b3bc  sp  0000d9dcc033f950  pc  0000dd0bd3a8b3e0  pst 0000000000001000
+12-04 12:17:47.124  6369  6369 F DEBUG   :     esr 0000000092000006
+12-04 12:17:47.124  6369  6369 F DEBUG   : 60 total frames
+12-04 12:17:47.124  6369  6369 F DEBUG   : backtrace:
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #00 pc 00000000000803e0  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #01 pc 00000000008a4fb8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #02 pc 00000000008de7a0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #03 pc 00000000008de838  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #04 pc 00000000008b7b64  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #05 pc 00000000008f6c80  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #06 pc 00000000008f7428  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #07 pc 0000000000463ee8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #08 pc 00000000006601e8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #09 pc 000000000066071c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #10 pc 0000000000b1b678  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #11 pc 000000000065f844  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #12 pc 000000000065f7e4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #13 pc 000000000065f574  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #14 pc 00000000006650d0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #15 pc 0000000000665084  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #16 pc 0000000000664e48  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #17 pc 00000000006fa28c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #18 pc 00000000006e9334  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #19 pc 00000000006e7e1c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #20 pc 00000000006e7c38  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #21 pc 00000000006e7ad0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #22 pc 0000000000b1f0b0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #23 pc 0000000000479494  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #24 pc 000000000047957c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #25 pc 0000000000479ab8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #26 pc 00000000004798ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #27 pc 00000000004772c4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #28 pc 0000000000476f28  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #29 pc 0000000000b1f4ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #30 pc 0000000000483670  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #31 pc 0000000000b1f0b0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #32 pc 0000000000479494  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #33 pc 000000000047957c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #34 pc 0000000000479ab8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #35 pc 00000000004798ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #36 pc 00000000004772c4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #37 pc 0000000000476f28  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #38 pc 0000000000476e94  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #39 pc 000000000047a0c8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #40 pc 000000000047a17c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #41 pc 0000000000a646f4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #42 pc 0000000000a65444  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #43 pc 0000000000a64350  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #44 pc 0000000000476d08  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #45 pc 0000000000476bfc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #46 pc 0000000000476bc0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #47 pc 0000000000463bdc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #48 pc 00000000008d83e4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #49 pc 0000000000a1f56c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #50 pc 000000000083b6fc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #51 pc 00000000004cf4f8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #52 pc 00000000004d2f78  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #53 pc 0000000000016ce8  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+1208) (BuildId: 1c7ec3fe3ccb6dac9d34c47cb24400be)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #54 pc 0000000000029c98  /system/lib64/libandroid.so (ALooper_pollOnce+104) (BuildId: 31b468232ae9e33a595ba7d6478918e4)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #55 pc 00000000004d3088  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #56 pc 00000000004d1234  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #57 pc 00000000004d106c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #58 pc 00000000000925c4  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+180) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
+12-04 12:17:47.124  6369  6369 F DEBUG   :       #59 pc 0000000000083de4  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
+--------- switch to main
+12-04 12:17:51.658  6380  6380 I libc    : SetHeapTaggingLevel: tag level set to 0
+12-04 12:17:51.661  6380  6380 I Zygote  : Process 6380 crated for com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.661  6380  6380 I ithubappflutter: Using CollectorTypeCMC GC.
+--------- switch to events
+12-04 12:17:51.680  6380  6380 I auditd  : avc=type=1400 audit(0.0:1410): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.680  6380  6380 W app_process64: type=1400 audit(0.0:1410): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.681  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:51.728  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:51.728  6380  6380 I auditd  : avc=type=1400 audit(0.0:1411): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.728  6380  6380 W app_process64: type=1400 audit(0.0:1411): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.735  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:51.735  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:51.735  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:51.732  6380  6380 I auditd  : avc=type=1400 audit(0.0:1412): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.732  6380  6380 W app_process64: type=1400 audit(0.0:1412): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.732  6380  6380 I auditd  : avc=type=1400 audit(0.0:1413): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.732  6380  6380 W app_process64: type=1400 audit(0.0:1413): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.732  6380  6380 I auditd  : avc=type=1400 audit(0.0:1414): avc:  denied  { read } for  comm="app_process64" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.732  6380  6380 W app_process64: type=1400 audit(0.0:1414): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.736  6380  6380 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 10196 <<<<<<
+--------- switch to events
+12-04 12:17:51.736  6380  6380 I auditd  : avc=type=1400 audit(0.0:1415): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.736  6380  6380 W ithubappflutter: type=1400 audit(0.0:1415): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.736  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+12-04 12:17:51.745  6380  6380 I AndroidRuntime: Using default boot image
+12-04 12:17:51.745  6380  6380 I AndroidRuntime: Leaving lock profiling enabled
+12-04 12:17:51.745  6380  6380 W libc    : Access denied finding property "odsign.verification.success"
+12-04 12:17:51.745  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:51.744  6380  6380 I auditd  : avc=type=1400 audit(0.0:1416): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=726 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.744  6380  6380 W ithubappflutter: type=1400 audit(0.0:1416): avc:  denied  { read } for  name="u:object_r:odsign_prop:s0" dev="tmpfs" ino=726 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:odsign_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.744  6380  6380 I auditd  : avc=type=1400 audit(0.0:1417): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.744  6380  6380 W ithubappflutter: type=1400 audit(0.0:1417): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.747  6380  6380 W com.shuyu.gsygithub.gsygithubappflutter: ART APEX data files are untrusted.
+12-04 12:17:51.747  6380  6380 I com.shuyu.gsygithub.gsygithubappflutter: Using CollectorTypeCMC GC.
+--------- switch to events
+12-04 12:17:51.744  6380  6380 I auditd  : avc=type=1400 audit(0.0:1418): avc:  denied  { getattr } for  comm="ithubappflutter" path="/apex/apex-info-list.xml" dev="tmpfs" ino=88 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.744  6380  6380 W ithubappflutter: type=1400 audit(0.0:1418): avc:  denied  { getattr } for  path="/apex/apex-info-list.xml" dev="tmpfs" ino=88 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:apex_info_file:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.796  6380  6380 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-04 12:17:51.802  6380  6380 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:51.803  6380  6380 D com.shuyu.gsygithub.gsygithubappflutter: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+12-04 12:17:51.803  6380  6380 D com.shuyu.gsygithub.gsygithubappflutter: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+12-04 12:17:51.803  6380  6380 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:51.804  6380  6380 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-04 12:17:51.805  6380  6380 I com.shuyu.gsygithub.gsygithubappflutter: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+12-04 12:17:51.812  6380  6380 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-04 12:17:51.813  6380  6380 W libc    : Access denied finding property "ro.product.device_for_attestation"
+12-04 12:17:51.813  6380  6380 W libc    : Access denied finding property "ro.product.manufacturer_for_attestation"
+12-04 12:17:51.813  6380  6380 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-04 12:17:51.813  6380  6380 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-04 12:17:51.813  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1419): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1419): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1420): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1420): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1421): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1421): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1422): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1422): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1423): avc:  denied  { read } for  comm="main" name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1423): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=537 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.812  6380  6380 I auditd  : avc=type=1400 audit(0.0:1424): avc:  denied  { read } for  comm="main" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.812  6380  6380 W main    : type=1400 audit(0.0:1424): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.818  6380  6380 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-04 12:17:51.819  6380  6380 D AndroidRuntime: Calling main entry com.android.internal.os.ExecInit
+12-04 12:17:51.819  6380  6380 D Zygote  : begin preload
+12-04 12:17:51.819  6380  6380 I Zygote  : Calling ZygoteHooks.beginPreload()
+12-04 12:17:51.838  6380  6380 I Zygote  : Preloading shared libraries...
+12-04 12:17:51.839  6380  6380 D nativeloader: Load libandroid.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:51.839  6380  6380 D nativeloader: Load libjnigraphics.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:51.839  6380  6380 D nativeloader: Load libcompiler_rt.so using system ns (caller=/system/framework/framework.jar!classes5.dex): ok
+12-04 12:17:51.839  6380  6380 E com.shuyu.gsygithub.gsygithubappflutter: Unable to find pattern file or unable to map it for am
+12-04 12:17:51.845  6380  6380 I Zygote  : Called ZygoteHooks.endPreload()
+12-04 12:17:51.847  6380  6380 D nativeloader: Load libjavacrypto.so using APEX ns com_android_conscrypt for caller /apex/com.android.conscrypt/javalib/conscrypt.jar: ok
+12-04 12:17:51.850  6380  6380 I Zygote  : Installed AndroidKeyStoreProvider in 4ms.
+12-04 12:17:51.850  6380  6380 D Zygote  : end preload
+12-04 12:17:51.850  6380  6380 I libc    : SetHeapTaggingLevel: tag level set to 0
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.nfc.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.admin.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.graphicsenv.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.database.sqlite is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.providers.calendar is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.power.feature.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settingslib.widget.theme.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.contextualsearch.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.ondeviceintelligence.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.projection.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.companion is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.controls.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.text.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.providers.contactkeys.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.intentresolver is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.companion.virtualdevice.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.uprobestats.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.net.thread.platform.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.view.contentprotection.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.surfaceflinger.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.hardware.input is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.sdk is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.input.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.tracing is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.biometrics is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.view.contentcapture.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.job is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.content.res is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.net.platform.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.aconfig.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.server.app is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.speech.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.stats is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.hardware.biometrics is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.car.feature is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.adpf is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.location.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settingslib.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.managedprovisioning.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.assist.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.net is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settingslib.widget.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.camera.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.hardware.libsensor.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.jank is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.providers.settings is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.multiuser is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.power.optimization is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.calllogbackup is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.mediasession.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.libvulkan.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.appfunctions.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.smartspace.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.providers.contacts.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.shell.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.aaudio is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.hardware.radio is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: suspend_service.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.midi is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.libcore.readonly is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.notification is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.systemui.shared is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.jank is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.wearable is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.audio is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.chooser is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.compat is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.alarm is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.apex.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.quickaccesswallet is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.usage is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.accessibility is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app.supervision.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.utils is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.chre.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.content.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.codec is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.os is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.nfc.nci.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.app is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.security.keystore2 is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.crashrecovery.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.tradeinmode.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.hardware.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.telecom.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settingslib.media.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.policy is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.audiopolicy is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.egg.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.compat.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.security is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.autofill is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.example.android.aconfig.demo.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.clipboard is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.view.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.companion.virtual.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.aconfig_new_storage is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.feature.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.systemui is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.power.batterysaver is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.widget.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.editing.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.codec.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.powerstats is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.egl.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.audioserver is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.deviceidle is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.nfc is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.permission.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.voice.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.content.pm is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.power.hint is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.os is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.service.dreams is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.libgui.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.hardware.usb.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.provider is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.job is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.foldables.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.telephony.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.webkit is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.credentials.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.documentsui.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.display.feature.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.notification is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.appwidget.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.frameworks.sensorservice.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.printspooler.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.window.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.net.wifi.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.tv.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.usb.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.os.vibrator is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.vold.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.hardware.devicestate.feature.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.usage is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.server is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.wm.shell is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.view.inputmethod is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.graphics.hwui.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.backup is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.internal.pm.pkg.component.flags is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.view.accessibility is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.audio is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.am is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.print is mapped to system
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settings.keyboard is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.server.policy.feature.flags is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settings.factory_reset is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settings.media_drm is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.launcher3 is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settings.accessibility is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.wallpaper is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.settings.flags is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.google.android.iwlan.flags is mapped to system_ext
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-04 12:17:51.853  6380  6380 I AconfigPackage: com.android.healthfitness.beta.test is mapped to com.android.healthfitness
+12-04 12:17:51.853  6380  6380 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-04 12:17:51.854  6380  6380 I AconfigPackage: com.android.rkpd.flags is mapped to com.android.rkpd
+12-04 12:17:51.854  6380  6380 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+12-04 12:17:51.854  6380  6380 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.art.native.flags is mapped to com.android.art
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.org.conscrypt.net.flags is mapped to com.android.conscrypt
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.crashrecovery.flags is mapped to com.android.crashrecovery
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-04 12:17:51.855  6380  6380 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-04 12:17:51.855  6380  6380 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-04 12:17:51.855  6380  6380 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+--------- switch to events
+12-04 12:17:51.856  6380  6380 I auditd  : avc=type=1400 audit(0.0:1425): avc:  denied  { read } for  comm="binder:6380_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.856  6380  6380 W binder:6380_2: type=1400 audit(0.0:1425): avc:  denied  { read } for  name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.859  6380  6398 W libc    : Access denied finding property "qemu.sf.lcd_density"
+12-04 12:17:51.859  6380  6398 W libc    : Access denied finding property "qemu.sf.lcd_density"
+--------- switch to events
+12-04 12:17:51.856  6380  6380 I auditd  : avc=type=1400 audit(0.0:1426): avc:  denied  { read } for  comm="binder:6380_2" name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.856  6380  6380 W binder:6380_2: type=1400 audit(0.0:1426): avc:  denied  { read } for  name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=755 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.860  6380  6380 I Typeface: Preloading /system/fonts/Roboto-Regular.ttf
+12-04 12:17:51.860  6380  6380 I Typeface: Preloading /system/fonts/RobotoStatic-Regular.ttf
+12-04 12:17:51.862  6380  6380 I SystemFonts: Loading font config from /system/etc/fonts.xml
+--------- switch to system
+12-04 12:17:51.876  6380  6380 V Configuration: Updating configuration, locales updated from [] to [en_AU]
+--------- switch to main
+12-04 12:17:51.880  6380  6380 D nativeloader: InitApexLibraries:
+12-04 12:17:51.880  6380  6380 D nativeloader:   com_android_art: libnativehelper.so
+12-04 12:17:51.880  6380  6380 D nativeloader:   com_android_i18n: libicui18n.so:libicuuc.so:libicu.so
+12-04 12:17:51.880  6380  6380 D nativeloader:   com_android_neuralnetworks: libneuralnetworks.so
+12-04 12:17:51.880  6380  6380 D nativeloader: InitDefaultPublicLibraries for_preload=0: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libclang_rt.hwasan-aarch64-android.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-04 12:17:51.880  6380  6380 D nativeloader: Configuring clns-1 for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.880  6380  6380 D nativeloader: InitExtendedPublicLibraries: 
+12-04 12:17:51.880  6380  6380 D nativeloader: InitVendorPublicLibraries: libOpenCL.so:libOpenCL-pixel.so:libedgetpu_client.google.so:libedgetpu_util.so:lib_aion_buffer.so:libgxp.so:libedgetpu_tachyon.google.so:libedgetpu_litert.so
+12-04 12:17:51.881  6380  6380 D nativeloader: InitProductPublicLibraries: 
+12-04 12:17:51.881  6380  6380 D nativeloader: Configuring clns-2 for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.882  6380  6380 D nativeloader: Configuring clns-3 for other apk /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64:/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.884  6380  6380 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment: Currently set values for:
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[com.android.angle, com.google.android.apps.tachyon]
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment:   angle_gl_driver_selection_values=[angle, native]
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment: com.shuyu.gsygithub.gsygithubappflutter is not listed in per-application setting
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast com.yottagames.gameofmafia com.Sunborn.SnqxExilium.Glo com.haoplay.game.and.exilium com.rockstargames.gtasa com.h73.jhqyna com.sega.CrazyTaxiplayhaven en.haoplay.and.rm
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment: com.shuyu.gsygithub.gsygithubappflutter is not listed in ANGLE allowlist or settings, returning default
+12-04 12:17:51.885  6380  6380 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+--------- switch to system
+12-04 12:17:51.892  6380  6400 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+--------- switch to main
+12-04 12:17:51.895  6380  6380 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-04 12:17:51.901  6380  6403 D nativeloader: Load /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so using class loader ns clns-3 (caller=/data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/base.apk): ok
+--------- switch to events
+12-04 12:17:51.908  6380  6380 I auditd  : avc=type=1400 audit(0.0:1427): avc:  denied  { read } for  comm="ithubappflutter" name="max_map_count" dev="proc" ino=50331 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.908  6380  6380 W ithubappflutter: type=1400 audit(0.0:1427): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=50331 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:51.935  6380  6380 D DesktopExperienceFlags: Toggle override initialized to: false
+12-04 12:17:51.935  6380  6380 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+--------- switch to events
+12-04 12:17:51.952  6380  6380 I wm_on_create_called: [Token=129264787,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=performCreate,time=56ms]
+12-04 12:17:51.953  6380  6380 I wm_on_start_called: [Token=129264787,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=handleStartActivity,time=0ms]
+12-04 12:17:51.953  6380  6380 I wm_on_resume_called: [Token=129264787,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=RESUME_ACTIVITY,time=0ms]
+--------- switch to main
+12-04 12:17:51.958  6380  6380 W libc    : Access denied finding property "ro.debuggable"
+--------- switch to events
+12-04 12:17:51.956  6380  6380 I auditd  : avc=type=1400 audit(0.0:1428): avc:  denied  { read } for  comm="ithubappflutter" name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to main
+12-04 12:17:51.956  6380  6380 W ithubappflutter: type=1400 audit(0.0:1428): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=835 scontext=u:r:untrusted_app_32:s0:c196,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.shuyu.gsygithub.gsygithubappflutter
+--------- switch to events
+12-04 12:17:51.961  6380  6380 I wm_on_top_resumed_gained_called: [Token=129264787,Component Name=com.shuyu.gsygithub.gsygithubappflutter.MainActivity,Reason=topStateChangedWhenResumed]
+--------- switch to main
+12-04 12:17:51.963  6380  6380 I WindowExtensionsImpl: Initializing Window Extensions, vendor API level=9, activity embedding enabled=false
+12-04 12:17:51.964  6380  6409 E Dart    : ../../../flutter/third_party/dart/runtime/vm/virtual_memory_posix.cc: 569: error: mprotect failed: 13 (Permission denied)
+--------- switch to crash
+12-04 12:17:51.964  6380  6409 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6409 (1.ui), pid 6380 (ithubappflutter)
+--------- switch to main
+12-04 12:17:51.979  6380  6380 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@70633cf
+12-04 12:17:51.983  6380  6380 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+--------- switch to events
+12-04 12:17:51.984  6380  6380 I surfaceview_layout: [window=SV[101719086 MainActivity],format=4,width=1080,height=2361,z=-2,sizeFrom=layout,attached=1,lifecycleStrategy=0,viewVisible=1]
+12-04 12:17:51.985  6380  6380 I surfaceview_callback: [window=SV[101719086 MainActivity],callback=surfaceCreated]
+--------- switch to main
+12-04 12:17:51.989  6380  6410 W libc    : Access denied finding property "vendor.product.pvr.debug_level"
+--------- switch to events
+12-04 12:17:51.992  6380  6380 I surfaceview_callback: [window=SV[101719086 MainActivity],callback=surfaceChanged -- format=4 w=1080 h=2361]
+12-04 12:17:51.993  6380  6380 I surfaceview_callback: [window=SV[101719086 MainActivity],callback=surfaceRedrawNeeded]
+12-04 12:17:51.993  6380  6380 I viewroot_draw_event: [window=VRI[MainActivity],event=Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+--------- switch to main
+12-04 12:17:51.994  6380  6380 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.shuyu.gsygithub.gsygithubappflutter.MainActivity@287515c, of which baseContext=android.app.ContextImpl@a5c3deb
+12-04 12:17:52.038  6424  6424 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+12-04 12:17:52.039  6424  6424 I crash_dump64: performing dump of process 6380 (target tid = 6409)
+--------- switch to crash
+12-04 12:17:52.181  6424  6424 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-04 12:17:52.181  6424  6424 F DEBUG   : Build fingerprint: 'google/frankel/frankel:16/BD3A.251105.010.E1/2025113001:user/release-keys'
+12-04 12:17:52.181  6424  6424 F DEBUG   : Kernel Release: '6.6.116-android15-8-ga0feb478fc8b-4k'
+12-04 12:17:52.181  6424  6424 F DEBUG   : Revision: 'MP1.0'
+12-04 12:17:52.181  6424  6424 F DEBUG   : ABI: 'arm64'
+12-04 12:17:52.181  6424  6424 F DEBUG   : Timestamp: 2025-12-04 23:17:52.050654243+1100
+12-04 12:17:52.181  6424  6424 F DEBUG   : Process uptime: 1s
+12-04 12:17:52.181  6424  6424 F DEBUG   : Executable: /system/bin/app_process64
+12-04 12:17:52.181  6424  6424 F DEBUG   : Cmdline: com.shuyu.gsygithub.gsygithubappflutter
+12-04 12:17:52.181  6424  6424 F DEBUG   : pid: 6380, tid: 6409, name: 1.ui  >>> com.shuyu.gsygithub.gsygithubappflutter <<<
+12-04 12:17:52.181  6424  6424 F DEBUG   : uid: 10196
+12-04 12:17:52.181  6424  6424 F DEBUG   : tagged_addr_ctrl: 000000000007fff1 (PR_TAGGED_ADDR_ENABLE, mask 0xfffe)
+12-04 12:17:52.181  6424  6424 F DEBUG   : pac_enabled_keys: 000000000000000f (PR_PAC_APIAKEY, PR_PAC_APIBKEY, PR_PAC_APDAKEY, PR_PAC_APDBKEY)
+12-04 12:17:52.181  6424  6424 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+12-04 12:17:52.181  6424  6424 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-04 12:17:52.181  6424  6424 F DEBUG   : Abort message: '../../../flutter/third_party/dart/runtime/vm/virtual_memory_posix.cc: 569: error: mprotect failed: 13 (Permission denied)'
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x0  0000000000000000  x1  0000000000001909  x2  0000000000000006  x3  0000db66cc500c40
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x4  000000000000000a  x5  000000000000000a  x6  000000000000000a  x7  000000000000002e
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x8  00000000000000f0  x9  fd682b1e395b3b00  x10 0000000000000001  x11 0000de9f186c4d50
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x12 0000000069317bef  x13 000000007fffffff  x14 0000000000031092  x15 0000000435200cd8
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x16 0000de9f18730330  x17 0000de9f187175c0  x18 0000db66cba28000  x19 00000000000018ec
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x20 0000000000001909  x21 00000000ffffffff  x22 0000db66cc5f8040  x23 0000dbee91019360
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x24 fffffffffffff000  x25 0000000000011000  x26 0000db66d533a000  x27 0000dd1c8b559000
+12-04 12:17:52.181  6424  6424 F DEBUG   :     x28 0000dcda7b84b928  x29 0000db66cc500cc0
+12-04 12:17:52.181  6424  6424 F DEBUG   :     lr  0000de9f186ad3bc  sp  0000db66cc500c40  pc  0000de9f186ad3e0  pst 0000000000001000
+12-04 12:17:52.181  6424  6424 F DEBUG   :     esr 0000000092000006
+12-04 12:17:52.181  6424  6424 F DEBUG   : 60 total frames
+12-04 12:17:52.181  6424  6424 F DEBUG   : backtrace:
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #00 pc 00000000000803e0  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #01 pc 00000000008a4fb8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #02 pc 00000000008de7a0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #03 pc 00000000008de838  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #04 pc 00000000008b7b64  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #05 pc 00000000008f6c80  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #06 pc 00000000008f7428  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #07 pc 0000000000463ee8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #08 pc 00000000006601e8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #09 pc 000000000066071c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #10 pc 0000000000b1b678  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #11 pc 000000000065f844  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #12 pc 000000000065f7e4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #13 pc 000000000065f574  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #14 pc 00000000006650d0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #15 pc 0000000000665084  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #16 pc 0000000000664e48  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #17 pc 00000000006fa28c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #18 pc 00000000006e9334  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #19 pc 00000000006e7e1c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #20 pc 00000000006e7c38  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #21 pc 00000000006e7ad0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #22 pc 0000000000b1f0b0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #23 pc 0000000000479494  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #24 pc 000000000047957c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #25 pc 0000000000479ab8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #26 pc 00000000004798ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #27 pc 00000000004772c4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #28 pc 0000000000476f28  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #29 pc 0000000000b1f4ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #30 pc 0000000000483670  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #31 pc 0000000000b1f0b0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #32 pc 0000000000479494  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #33 pc 000000000047957c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #34 pc 0000000000479ab8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #35 pc 00000000004798ac  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #36 pc 00000000004772c4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #37 pc 0000000000476f28  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #38 pc 0000000000476e94  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #39 pc 000000000047a0c8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #40 pc 000000000047a17c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #41 pc 0000000000a646f4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #42 pc 0000000000a65444  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #43 pc 0000000000a64350  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #44 pc 0000000000476d08  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #45 pc 0000000000476bfc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #46 pc 0000000000476bc0  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #47 pc 0000000000463bdc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libapp.so (BuildId: e4f372b4850e7e473dca0eabdbea0047)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #48 pc 00000000008d83e4  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #49 pc 0000000000a1f56c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #50 pc 000000000083b6fc  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #51 pc 00000000004cf4f8  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #52 pc 00000000004d2f78  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #53 pc 0000000000016ce8  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+1208) (BuildId: 1c7ec3fe3ccb6dac9d34c47cb24400be)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #54 pc 0000000000029c98  /system/lib64/libandroid.so (ALooper_pollOnce+104) (BuildId: 31b468232ae9e33a595ba7d6478918e4)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #55 pc 00000000004d3088  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #56 pc 00000000004d1234  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #57 pc 00000000004d106c  /data/app/~~1iGMOf4SBruP2Yo05fT2-A==/com.shuyu.gsygithub.gsygithubappflutter-BwhldiApTo_MeK0nR2Fz8g==/lib/arm64/libflutter.so (BuildId: 9ec216ce9544799f53126039938e2b66e6d4ca1a)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #58 pc 00000000000925c4  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+180) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
+12-04 12:17:52.181  6424  6424 F DEBUG   :       #59 pc 0000000000083de4  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: 7acd1e141579ab46fd1dbc81af8e3b53)
